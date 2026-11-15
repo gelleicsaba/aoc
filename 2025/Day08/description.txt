@@ -10,6 +10,7 @@ Their plan is to connect the junction boxes with long strings of lights. Most of
 
 The Elves are trying to figure out which junction boxes to connect so that electricity can reach every junction box. They even have a list of all of the junction boxes' positions in 3D space (your puzzle input).
 
+For example:
 
 162,817,812
 57,618,57
