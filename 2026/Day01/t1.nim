@@ -16,6 +16,7 @@ for line in lines:
         stat[num] = stat[num] + 1
     else:
         stat[num] = 1
+
 var top1 = -1
 var top1Key = -1
 for key, val in stat:
