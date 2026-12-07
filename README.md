@@ -8,8 +8,8 @@ Targeted language: NodeJS/Typescript, Python
 
 Here are the repos of some of my friends:
 
-* JabbaLaci: [https://github.com/jabbalaci/AdventOfCode2024](https://github.com/jabbalaci/AdventOfCode2024)
-* Mocsa: [https://github.com/Mocsa1974/AoC2024](https://github.com/Mocsa1974/AoC2024)
+* JabbaLaci: [https://github.com/jabbalaci](https://github.com/jabbalaci)
+* Mocsa: [https://github.com/Mocsa1974](https://github.com/Mocsa1974)
 
 ### Run typescript
 Install NodeJs and npm package manager, then run this command
